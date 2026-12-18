@@ -1,0 +1,45 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# Node / web UI
+node_modules/
+frontend/dist/
+.vite/
+
+# Build output (PyInstaller, Gradle, dist binaries)
+build/
+dist/
+
+# Android / Gradle
+android/.gradle/
+android/.kotlin/
+android/build/
+android/app/build/
+android/app/src/main/assets/www/
+.idea/
+*.iml
+local.properties
+
+# Signing material - never commit
+android/keystore/
+android/keystore.properties
+*.jks
+*.keystore
+
+# Device / runtime dumps
+*.hprof
+
+# Secrets and local config
+.env
+.env.*
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+*.log

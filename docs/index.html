@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>LocalShare – stream your own files on your own Wi-Fi</title>
+<meta name="description" content="LocalShare streams videos, music, photos and documents from your computer or phone to any device on your Wi-Fi. Files are shared in place, never uploaded, and no cloud account is needed.">
+<meta name="theme-color" content="#1e4a37">
+<meta property="og:title" content="LocalShare - your files stay home, everyone tunes in">
+<meta property="og:description" content="Open-source LAN file sharing and media streaming. No cloud, no uploads, no copies.">
+<meta property="og:type" content="website">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/anton-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="sr" href="#main">Skip to content</a>
+
+<header class="nav" id="top">
+  <div class="nav-in">
+    <div class="nav-left">
+      <span class="dots" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="nav-div"></span>
+      <nav class="nav-links" aria-label="Main">
+        <a href="#how">How it works</a><a href="#demo">Demo</a><a href="#use">How to use</a><a href="#when">When to use</a><a href="#faq">FAQ</a>
+      </nav>
+    </div>
+    <a class="logo" href="#top" aria-label="LocalShare home">L<b>O</b>CALSHARE</a>
+    <div class="nav-right">
+      <a class="tabbtn" href="#download"><span>Download</span><em><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v12m0 0l-5-5m5 5l5-5M5 20h14"/></svg></em></a>
+      <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="menu"><span class="bars" aria-hidden="true"><i></i><i></i><i></i></span></button>
+    </div>
+  </div>
+</header>
+<nav class="menu" id="menu" aria-label="Menu">
+  <a href="#how">How it works</a><a href="#demo">Demo</a><a href="#use">How to use</a><a href="#when">When to use</a><a href="#faq">FAQ</a>
+  <a class="btn orange" href="#download">Download</a>
+</nav>
+
+<main id="main">
+<!-- HERO -->
+<section class="hero" style="padding-bottom:20px">
+  <div class="wrap">
+    <p class="eyebrow"><b class="accent-l">Free &amp; open source</b> · LAN streaming without the cloud</p>
+    <div class="stage">
+      <h1 class="display"><span>Your files stay home.</span><span>Everyone tunes in.</span></h1>
+      <div class="stage-stickers">
+        <span class="sticker yellow s1">Video streaming<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 4l24 8.5-10 3.4-3.6 10.6z" fill="currentColor" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/></svg></span>
+        <span class="sticker orange s2">No cloud · No copies<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M3 4l24 8.5-10 3.4-3.6 10.6z" fill="currentColor" stroke="#fff" stroke-width="1.6" stroke-linejoin="round"/></svg></span>
+      </div>
+    </div>
+    <p class="hero-sub">LocalShare turns a computer or phone into a private streaming server for your Wi-Fi. Pick files and folders, scan a QR code, and any phone, laptop or smart TV browser can watch, listen and download. Nothing is uploaded.</p>
+    <div class="hero-cta">
+      <a class="tabbtn" href="#download"><span>Download LocalShare</span><em><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v12m0 0l-5-5m5 5l5-5M5 20h14"/></svg></em></a>
+      <a class="btn" href="#demo">Try the demo</a>
+    </div>
+    <p class="hero-note" id="osnote">Windows · Linux · Android (beta) · macOS (from source)</p>
+    <svg class="mascot" viewBox="0 0 160 120" role="img" aria-label="LocalShare mascot"><defs><filter id="st"><feMorphology in="SourceAlpha" operator="dilate" radius="3.2" result="d"/><feFlood flood-color="#fff"/><feComposite in2="d" operator="in" result="o"/><feMerge><feMergeNode in="o"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><g filter="url(#st)"><path d="M14 96c0-30 22-52 56-52s60 22 60 52c0 8-8 12-20 12H34c-12 0-20-4-20-12z" fill="#12402f"/><ellipse cx="62" cy="62" rx="32" ry="26" fill="#f5ecd7"/><path d="M30 56c10-4 26-5 40-3l10 4-4 14c-18 4-36 2-46-4z" fill="#0b1f16"/><circle cx="50" cy="63" r="6.5" fill="#f5ecd7"/><circle cx="72" cy="63" r="6.5" fill="#f5ecd7"/><circle cx="51.5" cy="64" r="3" fill="#0b1f16"/><circle cx="73.5" cy="64" r="3" fill="#0b1f16"/><path d="M54 79q9 7 19 0" stroke="#ea5328" stroke-width="3.5" stroke-linecap="round" fill="none"/><path d="M108 88c12-4 24 0 26 10 1 7-6 10-12 8l-16-4z" fill="#ea5328"/><path d="M118 80c6-12 14-18 22-18" stroke="#ea5328" stroke-width="8" stroke-linecap="round" fill="none"/><path d="M130 52a16 16 0 0116 16M126 44a24 24 0 0124 24" stroke="#f5ecd7" stroke-width="3.4" stroke-linecap="round" fill="none"/></g></svg>
+  </div>
+</section>
+
+<!-- FEATURES -->
+<section id="features" style="padding-top:20px">
+  <div class="wrap reveal">
+    <div class="tiles">
+      <div class="tile t1"><span class="num">0</span><h3>Copies made</h3><p>Files are shared by reference. They stay exactly where they are on your disk.</p></div>
+      <div class="tile t2"><span class="num">Range</span><h3>Seek anywhere</h3><p>HTTP Range streaming, so you can jump to any point in a big video without waiting.</p></div>
+      <div class="tile t3"><span class="num">QR</span><h3>One scan to join</h3><p>The QR code is generated on your device. Nothing leaves your network.</p></div>
+      <div class="tile t4"><span class="num">Read-only</span><h3>Safe by default</h3><p>Guests can watch and download, nothing more. Add a password whenever you want.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section id="how">
+  <div class="wrap reveal">
+    <span class="kicker">How it works</span>
+    <h2 class="h2">Three steps. <span class="accent">Zero uploads.</span></h2>
+    <p class="lede">The host runs a small server on your device. Everyone else just opens a link in their browser.</p>
+    <div class="grid3">
+      <div class="panel step"><span class="n">1</span><h3>Pick</h3><p class="muted" style="margin:0">Choose files or folders on the host. LocalShare gives each one a private ID and never reveals your real folder paths to guests.</p></div>
+      <div class="panel step"><span class="n">2</span><h3>Start sharing</h3><p class="muted" style="margin:0">Press the button. LocalShare finds your Wi-Fi address and shows a link and a QR code. Stop at any time and every guest is disconnected.</p></div>
+      <div class="panel step"><span class="n">3</span><h3>Tune in</h3><p class="muted" style="margin:0">Scan the QR code on a phone, TV or laptop on the same Wi-Fi. Videos, music, photos, PDFs and text open right in the browser.</p></div>
+    </div>
+    <div class="grid2" style="margin-top:20px">
+      <div class="panel"><h3>What you get</h3>
+        <ul class="list">
+          <li>Built-in player with seek, speed, subtitles (.srt/.vtt), fullscreen and keyboard shortcuts</li>
+          <li>Photo, PDF and text viewers, plus downloads for everything else</li>
+          <li>Search, sort and filter by type, with thumbnails</li>
+          <li>Live dashboard of connected devices and what they are watching</li>
+          <li>Optional password, adjustable session timeout, instant revoke</li>
+          <li>Live updates when files are added or removed</li>
+        </ul></div>
+      <div class="panel"><h3>Built to be safe</h3>
+        <ul class="list">
+          <li>Read-only by default, no uploads from guests</li>
+          <li>Blocks path traversal and links that escape a shared folder</li>
+          <li>Rejects look-alike hostnames and cross-site requests</li>
+          <li>Hidden files are left out unless you include them</li>
+          <li>Local only: it never contacts any outside server</li>
+        </ul></div>
+    </div>
+  </div>
+</section>
+
+<!-- DEMO -->
+<section id="demo">
+  <div class="wrap reveal">
+    <span class="kicker">Interactive demo</span>
+    <h2 class="h2">Poke around. <span class="accent">It's a mock-up.</span></h2>
+    <p class="lede">This is a sample with pretend files, so you can see how the app feels. Click a file, press play, flip the sharing switch.</p>
+    <div class="device">
+      <div class="dev-bar"><i></i><i></i><i></i><span class="dev-url" id="demoUrl">http://192.168.1.23:8000</span></div>
+      <div class="demo-body">
+        <div class="demo-main">
+          <h3 class="demo-title">The <span class="accent">Library</span></h3>
+          <label class="search"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><span class="sr">Search sample files</span><input id="dq" type="search" placeholder="Search by file name…" autocomplete="off"></label>
+          <div class="fchips" id="dchips" role="group" aria-label="Filter sample files">
+            <button class="chip" aria-pressed="true" data-t="all" aria-selected="true">All</button>
+            <button class="chip" data-t="video">Video</button><button class="chip" data-t="audio">Audio</button><button class="chip" data-t="image">Images</button><button class="chip" data-t="doc">Docs</button>
+          </div>
+          <div class="cards" id="dcards"></div>
+        </div>
+        <aside class="demo-side">
+          <div class="switchrow"><span id="sw-l"><span class="live-dot"></span>Sharing is on</span><button class="tog" id="tog" role="switch" aria-checked="true" aria-label="Sharing on or off"></button></div>
+          <div class="qrbox" id="qrbox"><canvas id="qr" width="29" height="29" aria-label="Sample QR code"></canvas><small>Scan with a phone on the same Wi-Fi<br><b id="qrurl">192.168.1.23:8000</b></small></div>
+          <div><h3 style="font-family:var(--display);font-weight:400;font-size:22px;text-transform:uppercase;margin:0 0 10px">Devices</h3><ul class="devs" id="devs"></ul></div>
+        </aside>
+      </div>
+    </div>
+    <p class="demo-note">Sample data only. The real app streams your actual files from your computer or phone.</p>
+  </div>
+</section>
+
+<!-- HOW TO USE -->
+<section id="use">
+  <div class="wrap reveal">
+    <span class="kicker">How to use</span>
+    <h2 class="h2">Up and running <span class="accent">in two minutes</span></h2>
+    <p class="lede">Pick the device that will hold the files. That device is the host. Everyone else is a viewer.</p>
+    <div class="tabs" role="tablist" aria-label="Setup guides">
+      <button class="chip" role="tab" id="tb-desk" aria-selected="true" aria-controls="tp-desk">Computer (host)</button>
+      <button class="chip" role="tab" id="tb-and" aria-selected="false" aria-controls="tp-and">Android phone (host)</button>
+      <button class="chip" role="tab" id="tb-view" aria-selected="false" aria-controls="tp-view">Phone, TV or laptop (viewer)</button>
+    </div>
+    <div class="panel">
+      <div class="tabpanel" id="tp-desk" role="tabpanel" aria-labelledby="tb-desk">
+        <ol class="steps-ol">
+          <li><div><b>Download and open LocalShare</b><span>Windows: run LocalShare.exe - nothing to install, no Python needed. Linux: run the standalone binary. Your browser opens the host page.</span></div></li>
+          <li><div><b>Add files or folders</b><span>Go to <i>Shares</i> and pick what to share. Original files stay where they are.</span></div></li>
+          <li><div><b>Press Start sharing</b><span>Allow the firewall prompt on Windows the first time. The Home page then shows your link and QR code.</span></div></li>
+          <li><div><b>Open the link on another device</b><span>Use the Wi-Fi address shown on Home. Not <span class="code">localhost</span>, which only works on the host.</span></div></li>
+        </ol>
+        <p class="muted" style="margin:18px 0 6px">Run from source (needs Python 3.12+):</p>
+        <pre class="code">./run.sh --start-sharing     # Linux / macOS
+run.bat                      # Windows</pre>
+      </div>
+      <div class="tabpanel" id="tp-and" role="tabpanel" aria-labelledby="tb-and" hidden>
+        <ol class="steps-ol">
+          <li><div><b>Install the Android app</b><span>The Android host is in beta. Download the APK from the release page and allow installs from your browser.</span></div></li>
+          <li><div><b>Add files or folders</b><span>Tap Add and choose with Android's own picker. Your files are not copied.</span></div></li>
+          <li><div><b>Start sharing</b><span>A notification keeps sharing alive in the background, with a Stop button.</span></div></li>
+          <li><div><b>Scan the QR code from another device</b><span>Viewers must be on the same Wi-Fi as the phone.</span></div></li>
+        </ol>
+        <div class="callout"><b>Beta</b><span>The Android host has not yet had the full real-device testing the desktop version has. Please report any problems on GitHub.</span></div>
+      </div>
+      <div class="tabpanel" id="tp-view" role="tabpanel" aria-labelledby="tb-view" hidden>
+        <ol class="steps-ol">
+          <li><div><b>Join the same Wi-Fi</b><span>Guest networks and some public Wi-Fi block devices from seeing each other.</span></div></li>
+          <li><div><b>Scan the QR code or type the address</b><span>For example <span class="code">http://192.168.1.23:8000</span>. Include <span class="code">http://</span> and the port.</span></div></li>
+          <li><div><b>Enter the password if asked</b><span>The host decides whether a password is needed.</span></div></li>
+          <li><div><b>Browse and play</b><span>No app to install. Smart TVs work through their built-in browser.</span></div></li>
+        </ol>
+        <div class="callout"><b>Tip</b><span>If a video won't play, the viewer shows whether the container or the codec is the problem. Formats the browser can't decode are reported, not converted.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHEN TO USE -->
+<section id="when">
+  <div class="wrap reveal when">
+    <span class="kicker">When to use it</span>
+    <h2 class="h2">Right tool, <span class="accent">right moment</span></h2>
+    <p class="lede">LocalShare is for people in the same place. It is not a cloud service.</p>
+    <div class="grid2">
+      <div class="panel yes"><h3>Great for</h3>
+        <ul class="list">
+          <li><b>Movie night:</b> play a movie from your laptop on the living-room TV</li>
+          <li><b>Big files, fast:</b> send a 20 GB folder to a friend in the room without uploading it anywhere</li>
+          <li><b>Music on every speaker</b> in the house, straight from your library</li>
+          <li><b>Photos and docs</b> to a visitor's phone, no cable and no account</li>
+          <li><b>Classrooms, workshops, offices:</b> share material with everyone on the local network</li>
+          <li><b>Privacy-first sharing:</b> nothing is stored on anyone else's servers</li>
+        </ul></div>
+      <div class="panel noo"><h3>Not the right tool for</h3>
+        <ul class="list no">
+          <li>Sharing with people on a different network or in another city</li>
+          <li>Anything that must stay available when your computer is off or asleep</li>
+          <li>Public internet hosting. It has no HTTPS or user accounts, so do not expose it</li>
+          <li>Converting video formats. It streams the original file, and the browser must be able to play it</li>
+          <li>Letting guests upload or edit files. It is read-only by design</li>
+        </ul></div>
+    </div>
+    <p class="lede" style="margin:20px 0 0">Need access away from home? Put your devices on a private network such as Tailscale first, then use LocalShare over it.</p>
+  </div>
+</section>
+
+<!-- DOWNLOAD -->
+<section id="download">
+  <div class="wrap reveal">
+    <span class="kicker">Download</span>
+    <h2 class="h2">Get <span class="accent">LocalShare</span></h2>
+    <p class="lede">Free and open source. Pick your system. We highlight the one you're using.</p>
+    <div class="os" id="os">
+      <div class="os-card" data-os="windows"><h3>Windows</h3><span class="badge ok">10 / 11</span><p>One standalone LocalShare.exe. No install, no Python.</p><a class="btn orange" data-asset="LocalShare.exe" href="#">Download .exe</a>
+        <p class="after-h">After download</p>
+        <ul class="ticks">
+          <li>Run LocalShare.exe</li>
+          <li>If Windows warns: More info → Run anyway</li>
+          <li>Allow the firewall prompt on private networks</li>
+          <li>Press Start sharing in the page that opens</li>
+        </ul></div>
+      <div class="os-card" data-os="mac"><h3>macOS</h3><span class="badge">From source</span><p>No standalone build yet. The .zip is for running from source with Python 3.12+.</p><a class="btn orange" data-asset="LocalShare-macOS.zip" href="#">Download .zip</a>
+        <p class="after-h">After download</p>
+        <ul class="ticks">
+          <li>Unzip the download</li>
+          <li>Install Python 3.12+ and Node 18+</li>
+          <li>Run ./run.sh in the project folder</li>
+          <li>Press Start sharing</li>
+        </ul></div>
+      <div class="os-card" data-os="linux"><h3>Linux</h3><span class="badge ok">x86-64</span><p>Standalone binary, or run the source with Python 3.12+.</p><a class="btn orange" data-asset="LocalShare-Linux.zip" href="#">Download .zip</a>
+        <p class="after-h">After download</p>
+        <ul class="ticks">
+          <li>Unzip, then run ./LocalShare</li>
+          <li>Press Start sharing</li>
+          <li>If others can't connect: sudo ufw allow 8000/tcp</li>
+        </ul></div>
+      <div class="os-card" data-os="android"><h3>Android</h3><span class="badge">Beta</span><p>Host from your phone. Allow "install from unknown sources" for the APK.</p><a class="btn yellow" data-asset="LocalShare.apk" href="#">Download .apk</a>
+        <p class="after-h">After download</p>
+        <ul class="ticks">
+          <li>Open the APK and allow installs from your browser</li>
+          <li>Tap Add and pick files or folders</li>
+          <li>Press Start sharing</li>
+          <li>Scan the QR from another device on the same Wi-Fi</li>
+        </ul></div>
+    </div>
+    <div class="callout"><b>iPhone / iPad</b><span>There is no iOS host app. iPhones and iPads work great as viewers through the browser.</span></div>
+    <p class="muted" style="margin-top:18px;font-size:14px">All downloads and the source code are on <a id="relLink" href="#" style="color:var(--lime)">the GitHub releases page</a>. Always check the file came from the project's official repository.</p>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="wrap reveal">
+    <span class="kicker">FAQ</span>
+    <h2 class="h2">Good <span class="accent">questions</span></h2>
+    <div class="faq" id="faqlist">
+      <details open><summary>Do my files get uploaded anywhere?</summary><div class="ans"><p>No. LocalShare streams straight from your device to viewers on your Wi-Fi. There is no cloud, no account and no analytics. Files are shared by reference and never copied.</p></div></details>
+      <details><summary>Why can't my phone open the page?</summary><div class="ans"><p>The most common cause is that sharing has not been started. Press <b>Start sharing</b> on the host, then open the <b>Wi-Fi address</b> it shows (not <span class="code">localhost</span>) on the phone.</p><p>Also check that both devices are on the same Wi-Fi, a VPN is off, the host's firewall allows the port, and your router does not have "client isolation" turned on.</p></div></details>
+      <details><summary>Can people outside my home watch?</summary><div class="ans"><p>Not directly, and you should not expose it to the open internet. It has no HTTPS or accounts. For remote access, use a private network such as Tailscale or WireGuard so only your own devices can reach it.</p></div></details>
+      <details><summary>Which video formats play?</summary><div class="ans"><p>Whatever the viewer's browser can play. MP4 with H.264 video and AAC audio works almost everywhere. LocalShare does not convert video; when a file won't play, the viewer tells you whether the container or the codec is the problem.</p></div></details>
+      <details><summary>Is it safe to leave sharing on?</summary><div class="ans"><p>It is read-only, blocks path tricks and look-alike hostnames, and can require a password. Even so, only share on networks you trust, and press <b>Stop sharing</b> when you're done. Stopping disconnects every guest immediately.</p></div></details>
+      <details><summary>Can I host from my phone?</summary><div class="ans"><p>Android can (beta). The host runs as a foreground service so sharing continues in the background. iPhones can only be viewers. Opening the website on a phone does not turn that phone into a host.</p></div></details>
+      <details><summary>Does it work on my smart TV?</summary><div class="ans"><p>Usually. Open the address in the TV's browser. Very old TV browsers may lay the page out poorly or lack codecs, and cannot be tested for every model.</p></div></details>
+      <details><summary>Does it cost anything?</summary><div class="ans"><p>No. It is free and open source.</p></div></details>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section style="padding-top:0">
+  <div class="wrap reveal">
+    <div class="cta"><div><h2 class="display">Ready to tune in?</h2><p>Download LocalShare and be streaming in two minutes.</p></div>
+      <a class="tabbtn" href="#download" style="justify-self:start"><span>Download</span><em><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v12m0 0l-5-5m5 5l5-5M5 20h14"/></svg></em></a></div>
+  </div>
+</section>
+</main>
+
+<footer class="foot" id="footer">
+  <div class="wrap">
+    <div class="fpanel">
+      <div class="f-top">
+        <div class="f-pitch">
+          <span class="kicker">Ready when you are</span>
+          <h2 class="display">Stream <span class="accent">at home.</span><br>Keep it <span class="accent-l">yours.</span></h2>
+          <p class="muted">Free and open source. Nothing leaves your Wi-Fi.</p>
+          <div class="f-actions">
+            <a class="tabbtn" href="#download"><span>Download</span><em><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v12m0 0l-5-5m5 5l5-5M5 20h14"/></svg></em></a>
+            <button class="cmd" id="copycmd" type="button" aria-label="Copy command: ./run.sh --start-sharing"><code>./run.sh --start-sharing</code><span id="cmdlab">Copy</span></button>
+          </div>
+        </div>
+        <svg class="f-mascot" id="fmascot" viewBox="0 0 160 120" role="img" aria-label="LocalShare mascot watching your cursor"><defs><filter id="st2"><feMorphology in="SourceAlpha" operator="dilate" radius="3.2" result="d"/><feFlood flood-color="#fff"/><feComposite in2="d" operator="in" result="o"/><feMerge><feMergeNode in="o"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs><g filter="url(#st2)"><path d="M14 96c0-30 22-52 56-52s60 22 60 52c0 8-8 12-20 12H34c-12 0-20-4-20-12z" fill="#12402f"/><ellipse cx="62" cy="62" rx="32" ry="26" fill="#f5ecd7"/><path d="M30 56c10-4 26-5 40-3l10 4-4 14c-18 4-36 2-46-4z" fill="#0b1f16"/><circle cx="50" cy="63" r="6.5" fill="#f5ecd7"/><circle cx="72" cy="63" r="6.5" fill="#f5ecd7"/><circle class="pupil" cx="51.5" cy="64" r="3" fill="#0b1f16"/><circle class="pupil" cx="73.5" cy="64" r="3" fill="#0b1f16"/><path d="M54 79q9 7 19 0" stroke="#ea5328" stroke-width="3.5" stroke-linecap="round" fill="none"/><path d="M108 88c12-4 24 0 26 10 1 7-6 10-12 8l-16-4z" fill="#ea5328"/><path d="M118 80c6-12 14-18 22-18" stroke="#ea5328" stroke-width="8" stroke-linecap="round" fill="none"/><path d="M130 52a16 16 0 0116 16M126 44a24 24 0 0124 24" stroke="#f5ecd7" stroke-width="3.4" stroke-linecap="round" fill="none"/></g></svg>
+      </div>
+      <div class="f-cols">
+        <nav aria-label="Product"><h3>Product</h3><a href="#how">How it works</a><a href="#demo">Interactive demo</a><a href="#use">How to use</a><a href="#when">When to use</a></nav>
+        <nav aria-label="Get it"><h3>Get it</h3><a href="#download">Download</a><a id="f-rel" href="#">Releases</a><a id="f-src" href="#">Source code</a><a href="#faq">FAQ</a></nav>
+        <nav aria-label="Help"><h3>Help</h3><a id="f-docs" href="#">Documentation</a><a id="f-ts" href="#">Troubleshooting</a><a id="f-iss" href="#">Report an issue</a></nav>
+        <div class="f-status"><h3>Status</h3><span class="badge ok"><span class="live-dot"></span>Private by design</span><p class="muted">No accounts, no analytics, no uploads. Your files stream straight from your device.</p></div>
+      </div>
+      <div class="f-word" id="fword" aria-hidden="true">LOCALSHARE</div>
+      <div class="f-bar"><span>© <span id="yr">2026</span> LocalShare · made for people who share a Wi-Fi</span><button class="btn sm" id="totop" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V6m0 0l-5 5m5-5l5 5"/></svg>Back to top</button></div>
+    </div>
+  </div>
+</footer>
+<div class="toasts" id="toasts" role="status" aria-live="polite"></div>
+
+<!-- demo viewer -->
+<div class="overlay" id="ov" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="vt">
+    <div class="mh"><h3 id="vt">File</h3><button class="icon-btn" id="vx" aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+    <div class="screen" id="scr"><div class="art" id="art"></div><span class="big" id="big"></span>
+      <button class="playbtn" id="pbtn" aria-label="Play or pause"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l13-7.5z"/></svg></button></div>
+    <div class="vctl" id="vctl"><button class="btn sm" id="pp">Play</button><span class="time" id="tm">0:00 / 0:00</span><input class="seek" id="seek" type="range" min="0" max="1000" value="0" aria-label="Seek"><button class="btn sm" id="spd">1×</button></div>
+    <div class="check" id="chk"></div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

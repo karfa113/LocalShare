@@ -1,0 +1,7 @@
+fastapi>=0.110
+uvicorn[standard]>=0.29
+pydantic>=2.6
+segno>=1.6
+psutil>=5.9
+pillow>=10.0
+zeroconf>=0.130  # optional: mDNS/Bonjour advertisement

@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=LocalShare
+Comment=Share files and stream media on your local network
+Exec=/opt/localshare/LocalShare
+Terminal=false
+Categories=Network;FileTransfer;
