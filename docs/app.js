@@ -1,6 +1,6 @@
 /* LocalShare product site – no framework, no build step. */
-// ★ EDIT THESE TWO LINES after you create your GitHub repo ★
-var REPO = 'YOUR-USERNAME/localshare';       // e.g. 'jane/localshare'
+// GitHub repository that hosts the source and release downloads.
+var REPO = 'karfa113/LocalShare';
 var DOCS = 'https://github.com/' + REPO + '/tree/main/docs';
 (function () {
   'use strict';
