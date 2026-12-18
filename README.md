@@ -35,7 +35,7 @@ exactly these names, or change the names in `index.html` (`data-asset="..."`):
 | `LocalShare.exe` | Windows app (`python desktop/build.py` on Windows → `dist/LocalShare.exe`) |
 | `LocalShare-macOS.zip` | macOS source package (run with Python 3.12+; no standalone app yet) |
 | `LocalShare-Linux.zip` | Linux binary (build on Linux) |
-| `LocalShare.apk` | Android app (`android/gradlew assembleRelease`) |
+| `app-release.apk` | Android app (`android/gradlew assembleRelease`; rename it to `LocalShare.apk` on upload if you prefer) |
 
 Only list a platform once you have actually built and tested that download.
 
